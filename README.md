@@ -17,3 +17,4 @@ chmod +x ./Symsolon-v0.7-i686.AppImage
 - **Oroboros v20260924** **[Here](https://github.com/Uthopik/oroboros-astrology)**
 - **Openastro v1.2** **[Here](https://github.com/Uthopik/openastro-astrology)**
 - **Zodiac v0.7.1** **[Here](https://github.com/Uthopik/zodiac-astrology)**
+- Numerology in **Base 9** and **Base 22** **[Here](https://github.com/Uthopik/numerology)**
